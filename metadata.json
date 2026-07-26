@@ -1,0 +1,6 @@
+{
+  "name": "Job Board",
+  "description": "Full-stack job board platform where employers post openings and candidates search, apply with resumes, and track applications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
